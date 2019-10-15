@@ -4,7 +4,7 @@
 
 1. Download the latest installer from [here](https://github.com/kanors-emr/VEDA-Installation/raw/master/VedaInstaller.exe).
 2. Suppose you wish to install VEDA applications in the C Drive (C:\)
-3. From the account who will be using the VEDA applications, create a folder called as VEDA and assign Full Permissions to him. [VedaSupport website](http://support.kanors-emr.org/#Installation/SubFile_Knownissuesworkarounds/windowsvedapermissions.htm){:target="_blank" rel="noopener"} has all the details on assigning user permissions
+3. From the account who will be using the VEDA applications, create a folder called as VEDA and assign Full Permissions to him. <a href="http://support.kanors-emr.org/#Installation/SubFile_Knownissuesworkarounds/windowsvedapermissions.htm" target="blank">VedaSupport website</a> has all the details on assigning user permissions
 4. Place the latest downloaded VedaInstaller.exe in this folder
 5. If you're using **Windows 10 Operating System** then right click over the latest downloaded VedaInstaller.exe and right under the '_**General**_' tab, if it's blocked, then select '_**Unblock**_' Application
 6. If you're using an Antivirus software, add an exclusion of the VedaInstaller.exe
