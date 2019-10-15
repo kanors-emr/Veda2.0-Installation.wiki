@@ -4,7 +4,7 @@
 
 <a href="http://example.com/" target="_blank">Hello, world!</a>
 
-[Google](https://google.com)
+[Google](https://google.com){target="_blank"}
 
 
 1. Download the latest installer from [here](https://github.com/kanors-emr/VEDA-Installation/raw/master/VedaInstaller.exe).
