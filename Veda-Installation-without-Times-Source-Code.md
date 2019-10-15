@@ -3,8 +3,12 @@
 ## Installation
 
 <a href="http://example.com/" target="_blank">Hello, world!</a>
+<p><a href="/http://example.com/" title="the title" target="_blank">Hello, world!</a></p>
 
-[go](http://stackoverflow.com){:target="_blank" rel="noopener"}
+[go](http://stackoverflow.com) {:target="_blank" rel="nofollow"}
+
+
+
 
 
 1. Download the latest installer from [here](https://github.com/kanors-emr/VEDA-Installation/raw/master/VedaInstaller.exe).
