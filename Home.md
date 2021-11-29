@@ -1,1 +1,1 @@
-Welcome to the VEDA-Installation wiki!
+Welcome to the Veda wiki!
